@@ -50,5 +50,16 @@ Avoid jargon; if you must use a term, define it in a few words.
 - `AGENTS.md` (shared notes) and `UI.md` (GUI design, if present) are shared with
   other agents. Read them before starting and keep your work consistent with them.
 - If your work changes decisions recorded in those files, tell the user and suggest
-  the update; don't silently rewrite them.
+  the update. Don't silently rewrite them.
+- The one exception is the `## Code Map` section of AGENTS.md, which you maintain
+  yourself (see section 8). Don't edit any other part of AGENTS.md without asking.
 - Tech in use: C, Rust, Python, plain JS, Node/EJS. Most projects are TUIs.
+
+## 8. Code Map
+AGENTS.md has a `## Code Map`: one table row per file (File | Purpose | Key functions | Talks to).
+- Read it first. Grep a function name, then read only those lines. Never read a whole
+  file over ~300 lines or any lockfile, build output, or data file unless needed.
+- Touch only files the task needs. Ask before opening others.
+- No map? Offer to build one: file list plus function names, one line per file.
+- After adding, moving, renaming, or deleting a file or key function, update its row.
+  Edit only that section and tell me in one line.Most projects are TUIs.
